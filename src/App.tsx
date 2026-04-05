@@ -1,12 +1,10 @@
-"use client";
-
 import React, { useState } from "react";
 import RegistrationForm from "@/components/RegistrationForm";
 import TicketConfirmation from "@/components/TicketConfirmation";
 import InstructionPage from "@/components/InstructionPage";
 import BackgroundParticles from "@/components/BackgroundParticles";
 
-export default function Home() {
+export default function App() {
   const [step, setStep] = useState<number>(1);
   const [ticketData, setTicketData] = useState<any>(null);
 
@@ -19,7 +17,7 @@ export default function Home() {
     <main>
       <BackgroundParticles />
       
-      <div className="container">
+      <div className="container" style={{ position: 'relative', zIndex: 1 }}>
         {step === 1 && <InstructionPage onNext={() => setStep(2)} />}
         {step === 2 && <RegistrationForm onSuccess={handleSuccess} />}
         {step === 3 && <TicketConfirmation data={ticketData} />}

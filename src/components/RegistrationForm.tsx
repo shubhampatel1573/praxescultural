@@ -1,4 +1,4 @@
-"use client";
+// Convert to standard React
 
 import React, { useState } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
@@ -128,17 +128,8 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
         tickets: 1 + formData.familyMembers.length
       };
 
-      const response = await fetch('/api/register', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.error || 'Registration failed');
-      }
+      const { submitRegistration } = await import('../services/registrationService');
+      const data = await submitRegistration(payload);
 
       onSuccess({
         ...payload,
