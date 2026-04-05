@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import RegistrationForm from "@/components/RegistrationForm";
 import TicketConfirmation from "@/components/TicketConfirmation";
 import InstructionPage from "@/components/InstructionPage";

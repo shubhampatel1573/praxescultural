@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from 'react';
+import { useRef } from 'react';
 import html2canvas from 'html2canvas';
 import { Download, CheckCircle } from 'lucide-react';
 import { RegistrationFormData } from './RegistrationForm';
