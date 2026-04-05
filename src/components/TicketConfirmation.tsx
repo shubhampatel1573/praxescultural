@@ -86,8 +86,27 @@ export default function TicketConfirmation({ data }: TicketConfirmationProps) {
           <div className="ticket-detail row">
             <div className="ticket-detail">
               <span className="ticket-label">Total Tickets</span>
-              <span className="ticket-value">{data.tickets}</span>
+              <span className="ticket-value">{data.tickets} (Student + Family)</span>
             </div>
+            <div className="ticket-detail">
+              <span className="ticket-label">Entry Fee</span>
+              <span className="ticket-value">₹ 100 / person</span>
+            </div>
+          </div>
+
+          <div style={{
+            marginTop: '1rem',
+            background: 'var(--primary-gold)',
+            color: '#000',
+            padding: '1rem 1.5rem',
+            borderRadius: '8px',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            boxShadow: '0 4px 15px rgba(212, 175, 55, 0.3)'
+          }}>
+            <span style={{ fontSize: '1.1rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px' }}>Total Amount:</span>
+            <span style={{ fontSize: '1.6rem', fontWeight: 900 }}>₹ {data.tickets * 100}</span>
           </div>
 
           <div className="ticket-detail row">

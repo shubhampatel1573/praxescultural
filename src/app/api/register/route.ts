@@ -49,7 +49,11 @@ export async function POST(request: Request) {
     }
 
     const newTicketId = getNextTicketId();
-    const timestamp = new Date().toISOString();
+    const timestamp = new Date().toLocaleString('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      dateStyle: 'medium',
+      timeStyle: 'medium'
+    });
 
     // Construct the rows for Google Sheets mapping logic you requested
     // Row 1: Base Student
@@ -110,6 +114,7 @@ export async function POST(request: Request) {
 
     // Generate real time logic for the final Ticket image
     const generatedTime = new Date().toLocaleString('en-IN', {
+      timeZone: 'Asia/Kolkata',
       dateStyle: 'medium',
       timeStyle: 'short'
     });

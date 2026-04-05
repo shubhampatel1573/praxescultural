@@ -11,7 +11,12 @@ export default function InstructionPage({ onNext }: InstructionPageProps) {
 
   return (
     <div className="glass-panel" style={{ maxWidth: '800px' }}>
-      <h2 className="title" style={{ fontSize: '2rem', marginBottom: '1.5rem' }}>Important Instructions / મહત્વની સૂચનાઓ</h2>
+      <h2 className="title" style={{ fontSize: '2rem', marginBottom: '1rem' }}>Important Instructions / મહત્વની સૂચનાઓ</h2>
+      <div style={{ textAlign: 'center', background: 'rgba(255, 69, 58, 0.15)', border: '1px solid rgba(255, 69, 58, 0.5)', padding: '1rem', borderRadius: '8px', marginBottom: '1.5rem' }}>
+        <p style={{ color: '#ff6b6b', fontSize: '1.1rem', margin: 0, fontWeight: 'bold', letterSpacing: '0.5px' }}>
+          Cultural Night is only allowed for students of Government Engineering College, Palanpur.
+        </p>
+      </div>
       
       <div style={{ background: 'rgba(0,0,0,0.3)', padding: '1.5rem', borderRadius: '10px', marginBottom: '2rem', lineHeight: '1.6' }}>
         <h3 style={{ color: 'var(--primary-gold)', marginBottom: '1rem', borderBottom: '1px solid rgba(212, 175, 55, 0.3)', paddingBottom: '0.5rem' }}>
